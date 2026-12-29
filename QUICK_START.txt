@@ -1,0 +1,200 @@
+═══════════════════════════════════════════════════════════════════════
+   SETH & GREEVS PHARMACEUTICAL PRIVATE LIMITED
+   Website Quick Start Guide
+═══════════════════════════════════════════════════════════════════════
+
+🚀 HOW TO LAUNCH THE WEBSITE
+══════════════════════════════
+
+METHOD 1: Direct Browser Launch (Easiest)
+-----------------------------------------
+1. Navigate to: C:\Users\kanda\pharma-website
+2. Double-click on "index.html"
+3. Your default browser will open the homepage
+4. Navigate through the site using the top menu
+
+
+METHOD 2: VS Code Live Server (Recommended for Development)
+-----------------------------------------------------------
+1. Open VS Code
+2. File > Open Folder > Select "pharma-website" folder
+3. Install "Live Server" extension (if not installed)
+4. Right-click on index.html
+5. Select "Open with Live Server"
+6. Website opens with auto-refresh on save
+
+
+METHOD 3: Python HTTP Server
+----------------------------
+1. Open PowerShell/Command Prompt
+2. Navigate to: cd C:\Users\kanda\pharma-website
+3. Run: python -m http.server 8000
+4. Open browser and go to: http://localhost:8000
+
+
+METHOD 4: Node.js HTTP Server
+-----------------------------
+1. Open PowerShell/Command Prompt
+2. Navigate to: cd C:\Users\kanda\pharma-website
+3. Run: npx http-server
+4. Open the URL shown in the terminal
+
+
+═══════════════════════════════════════════════════════════════════════
+📄 WEBSITE PAGES
+═══════════════════════════════════════════════════════════════════════
+
+✓ Homepage             → index.html
+✓ About Us             → about.html
+✓ Vision & Mission     → vision-mission.html
+✓ Products             → products.html
+✓ Contact Us           → contact.html
+
+
+═══════════════════════════════════════════════════════════════════════
+✨ KEY FEATURES TO TEST
+═══════════════════════════════════════════════════════════════════════
+
+Navigation
+----------
+✓ Click each menu item to navigate between pages
+✓ Notice the active page is highlighted in the menu
+✓ On mobile, click the hamburger icon (☰) to open/close menu
+
+WhatsApp Integration
+-------------------
+✓ Look for the green floating button in the bottom-right corner
+✓ Click it to open WhatsApp chat (works on all pages)
+✓ Hover over it to see the tooltip
+
+Products Page
+------------
+✓ Click "View Details" on any product card
+✓ A modal/popup will appear with product information
+✓ Click the X or outside the modal to close it
+
+Contact Form
+-----------
+✓ Fill out the contact form on the Contact Us page
+✓ Try submitting with empty fields (validation will trigger)
+✓ Fill all fields correctly to see success message
+
+ISO Certificate
+--------------
+✓ On the homepage, scroll to "Quality Commitment" section
+✓ Click on the certificate image to view it in full screen
+✓ Click anywhere to close the lightbox
+
+Responsive Design
+----------------
+✓ Resize your browser window to see responsive behavior
+✓ Test on mobile devices or use browser DevTools (F12)
+✓ Switch between mobile, tablet, and desktop views
+
+
+═══════════════════════════════════════════════════════════════════════
+📱 CONTACT INFORMATION (All Clickable)
+═══════════════════════════════════════════════════════════════════════
+
+Phone:    +91 9492941100 (Click to call)
+WhatsApp: +91 9492941100 (Click to chat)
+Email:    seth&greevspharma@gmail.com (Click to email)
+
+Address:
+4-193B, Kottalapalli Village, Vemulakota
+Prakasam, Markapur
+Andhra Pradesh, India – 523329
+
+
+═══════════════════════════════════════════════════════════════════════
+🎨 DESIGN HIGHLIGHTS
+═══════════════════════════════════════════════════════════════════════
+
+✓ Professional pharmaceutical corporate design
+✓ Fully responsive on all devices
+✓ Modern gradient hero sections
+✓ Smooth animations and hover effects
+✓ Professional icon integration (Font Awesome)
+✓ Clean typography (Poppins & Roboto fonts)
+✓ ISO 9001:2015 certification showcase
+✓ Founder profile with photograph
+✓ Product catalogue with images
+✓ Interactive contact form with validation
+✓ Google Maps integration
+✓ WhatsApp floating button on every page
+
+
+═══════════════════════════════════════════════════════════════════════
+📊 PROJECT STATISTICS
+═══════════════════════════════════════════════════════════════════════
+
+HTML Pages:        5 files
+CSS Stylesheets:   1 file (23.2 KB)
+JavaScript Files:  1 file (10.7 KB)
+Images:            6 files (521.6 KB)
+Documentation:     2 files (README.md + this guide)
+
+Total Project Size: ~622 KB
+Browser Support:    Chrome, Firefox, Edge, Safari, Opera
+Mobile Friendly:    Yes (100% responsive)
+SEO Optimized:      Yes (meta tags, semantic HTML)
+
+
+═══════════════════════════════════════════════════════════════════════
+⚠️ IMPORTANT NOTES
+═══════════════════════════════════════════════════════════════════════
+
+1. CONTACT FORM: The form validates data but doesn't send emails 
+   (no backend configured). It shows a success message after validation.
+
+2. IMAGES: All existing images are preserved and correctly linked.
+   Image extensions: .jpeg and .jpg (both are correctly used).
+
+3. WHATSAPP: All WhatsApp links use the official wa.me format and 
+   will open WhatsApp Web or WhatsApp app when clicked.
+
+4. GOOGLE MAPS: The map requires internet connection to load.
+
+5. FONTS & ICONS: Font Awesome and Google Fonts load from CDN 
+   (internet connection required for first load).
+
+
+═══════════════════════════════════════════════════════════════════════
+🔧 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════
+
+Issue: Images not loading
+Solution: Ensure you're opening the site from the correct folder and
+         all image files are in the "images" folder.
+
+Issue: Fonts/Icons not showing
+Solution: Check your internet connection. Fonts and icons load from CDN.
+
+Issue: Mobile menu not working
+Solution: Ensure JavaScript is enabled in your browser.
+
+Issue: Contact form not submitting
+Solution: This is expected - no backend is configured. The form will
+         show a validation message after checking all fields.
+
+
+═══════════════════════════════════════════════════════════════════════
+📧 FOR SUPPORT OR QUESTIONS
+═══════════════════════════════════════════════════════════════════════
+
+Contact: Venkata Reddy Yeruva
+Position: Founder & Managing Director
+Phone:    +91 9492941100
+Email:    seth&greevspharma@gmail.com
+
+
+═══════════════════════════════════════════════════════════════════════
+
+                    Website Built Successfully! ✓
+
+              "Trusted Quality. Better Health. Every Day."
+
+        © 2026 Seth & Greevs Pharmaceutical Private Limited
+                     All Rights Reserved
+
+═══════════════════════════════════════════════════════════════════════

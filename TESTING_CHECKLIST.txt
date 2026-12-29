@@ -1,0 +1,398 @@
+═══════════════════════════════════════════════════════════════════════
+   WEBSITE TESTING CHECKLIST
+   Seth & Greevs Pharmaceutical Private Limited
+═══════════════════════════════════════════════════════════════════════
+
+Use this checklist to verify all website features are working correctly.
+
+═══════════════════════════════════════════════════════════════════════
+📱 NAVIGATION TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Desktop Navigation:
+[ ] Click "Home" - loads index.html
+[ ] Click "About Us" - loads about.html
+[ ] Click "Vision & Mission" - loads vision-mission.html
+[ ] Click "Products" - loads products.html
+[ ] Click "Contact Us" - loads contact.html
+[ ] Logo clicks returns to homepage
+[ ] Active page is highlighted in menu
+
+Mobile Navigation:
+[ ] Hamburger menu icon (☰) appears on mobile/small screens
+[ ] Click hamburger - menu slides open
+[ ] Click menu item - page loads and menu closes
+[ ] Click outside menu - menu closes
+[ ] All 5 pages are accessible
+
+
+═══════════════════════════════════════════════════════════════════════
+🏠 HOMEPAGE TESTING (index.html)
+═══════════════════════════════════════════════════════════════════════
+
+Hero Section:
+[ ] Company name displayed correctly
+[ ] Main heading visible and readable
+[ ] Hero description text shows
+[ ] Tagline in gold color visible
+[ ] "Explore Our Products" button works (goes to products.html)
+[ ] "Contact Us" button works (goes to contact.html)
+
+About Section:
+[ ] "Who We Are" heading visible
+[ ] Company description text readable
+[ ] "Read More" button goes to about.html
+
+Business Focus:
+[ ] 4 cards displayed with icons
+[ ] All icons load correctly
+[ ] All descriptions are readable
+
+Featured Products:
+[ ] 3 product cards displayed
+[ ] Product images load (product-1, 2, 3)
+[ ] Product names and compositions visible
+[ ] "View Details" buttons go to products.html
+[ ] "View All Products" button goes to products.html
+
+Founder Section:
+[ ] Founder photo loads (founder.jpeg)
+[ ] Name: Venkata Reddy Yeruva displayed
+[ ] Designation displayed
+[ ] Description text readable
+
+Quality Section:
+[ ] ISO certificate image loads (iso-certificate.jpeg)
+[ ] Certificate details displayed correctly
+[ ] "View Certificate" button works
+[ ] Click certificate image - opens lightbox
+[ ] Click outside lightbox - closes
+
+CTA Section:
+[ ] "Contact Us" button works
+[ ] "WhatsApp Us" button opens WhatsApp
+
+
+═══════════════════════════════════════════════════════════════════════
+📖 ABOUT US PAGE TESTING (about.html)
+═══════════════════════════════════════════════════════════════════════
+
+[ ] Page title shows "About Us"
+[ ] Company description (3 paragraphs) readable
+[ ] Founder photo loads
+[ ] Founder information displayed
+[ ] Company overview table displays correctly (7 rows)
+[ ] All 6 business focus cards load with icons
+[ ] Registration details grid displays (8 cards)
+[ ] All registration information accurate
+
+
+═══════════════════════════════════════════════════════════════════════
+🎯 VISION & MISSION PAGE TESTING (vision-mission.html)
+═══════════════════════════════════════════════════════════════════════
+
+Vision Section:
+[ ] Vision statement displayed in gradient box
+[ ] Vision explanation (3 paragraphs) readable
+
+Mission Section:
+[ ] 4 mission items displayed
+[ ] Numbers 1-4 in circular badges
+[ ] All mission titles and descriptions readable
+
+Core Values:
+[ ] 6 value cards displayed in grid
+[ ] All icons load correctly
+[ ] All value descriptions readable
+
+
+═══════════════════════════════════════════════════════════════════════
+📦 PRODUCTS PAGE TESTING (products.html)
+═══════════════════════════════════════════════════════════════════════
+
+Product Cards:
+[ ] 3 product cards displayed
+[ ] All product images load
+[ ] SETHPARA Tablets shows correct composition
+[ ] Other products show "coming soon" info
+
+Modal Functionality:
+[ ] Click "View Details" on Product 1 - modal opens
+[ ] Modal shows correct product info
+[ ] Click X button - modal closes
+[ ] Click outside modal - modal closes
+[ ] Press ESC key - modal closes
+[ ] "Contact Us" button in modal works
+[ ] "WhatsApp" button in modal works
+
+Additional Sections:
+[ ] 3 category cards display (Tablets, Syrups, Injectables)
+[ ] 4 quality commitment cards display
+[ ] All icons load correctly
+
+
+═══════════════════════════════════════════════════════════════════════
+📞 CONTACT PAGE TESTING (contact.html)
+═══════════════════════════════════════════════════════════════════════
+
+Contact Information:
+[ ] Company name displayed
+[ ] Founder name and title displayed
+[ ] Phone number clickable (tel: link)
+[ ] WhatsApp number clickable (wa.me link)
+[ ] Email address clickable (mailto: link)
+[ ] Full address displayed correctly
+
+Contact Form:
+[ ] All 5 fields visible (Name, Email, Phone, Subject, Message)
+[ ] Try submitting empty form - shows error message
+[ ] Enter invalid email - shows error message
+[ ] Enter short phone - shows error message
+[ ] Fill all fields correctly - shows success message
+[ ] Form resets after successful validation
+
+Google Maps:
+[ ] Map loads in iframe
+[ ] Address shown below map
+[ ] Map is interactive (zoom, pan)
+
+Additional Info:
+[ ] Business hours card displays
+[ ] Business enquiries card displays
+[ ] Product enquiries card displays
+[ ] "WhatsApp Us" button works
+[ ] "Call Now" button works
+
+
+═══════════════════════════════════════════════════════════════════════
+💬 WHATSAPP INTEGRATION TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Floating Button:
+[ ] Green WhatsApp button visible on homepage
+[ ] Button visible on about page
+[ ] Button visible on vision-mission page
+[ ] Button visible on products page
+[ ] Button visible on contact page
+[ ] Button fixed in bottom-right corner
+[ ] Hover shows tooltip "Chat with us on WhatsApp"
+[ ] Click opens WhatsApp (wa.me/919492941100)
+[ ] Opens in new tab/window
+
+Other WhatsApp Links:
+[ ] Hero section WhatsApp button works
+[ ] CTA section WhatsApp buttons work
+[ ] Contact page WhatsApp buttons work
+[ ] Product modal WhatsApp button works
+
+
+═══════════════════════════════════════════════════════════════════════
+📱 RESPONSIVE DESIGN TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Desktop (1200px+):
+[ ] All sections display in multi-column layout
+[ ] Images are properly sized
+[ ] Text is readable
+[ ] Navigation menu horizontal
+[ ] Footer in 3 columns
+
+Tablet (768px - 1023px):
+[ ] Layout adjusts for smaller screen
+[ ] Cards stack appropriately
+[ ] Images scale correctly
+[ ] Text remains readable
+[ ] Navigation still horizontal
+
+Mobile (320px - 767px):
+[ ] All content stacks in single column
+[ ] Images fit screen width
+[ ] Text is readable without zooming
+[ ] Hamburger menu appears and works
+[ ] Footer stacks vertically
+[ ] WhatsApp button visible and clickable
+[ ] All buttons are touch-friendly
+[ ] Forms are easy to fill on mobile
+
+
+═══════════════════════════════════════════════════════════════════════
+🔗 LINK TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Header Navigation (all pages):
+[ ] Home link works
+[ ] About Us link works
+[ ] Vision & Mission link works
+[ ] Products link works
+[ ] Contact Us link works
+[ ] Logo link works
+
+Footer Links (all pages):
+[ ] All 5 quick links work
+[ ] Phone link opens phone app
+[ ] Email link opens email client
+[ ] All footer links on all 5 pages work
+
+Button Links:
+[ ] All CTA buttons work
+[ ] All "Read More" buttons work
+[ ] All "View Details" buttons work
+[ ] All "Contact Us" buttons work
+[ ] All WhatsApp buttons work
+
+
+═══════════════════════════════════════════════════════════════════════
+🎨 VISUAL TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Design Consistency:
+[ ] Same header on all pages
+[ ] Same footer on all pages
+[ ] Same color scheme throughout
+[ ] Same fonts throughout
+[ ] Same button styles
+[ ] Same card styles
+
+Images:
+[ ] Logo loads on all pages
+[ ] Founder photo loads correctly
+[ ] All product photos load
+[ ] ISO certificate loads
+[ ] No broken image icons
+[ ] Images have proper alt text
+
+Colors:
+[ ] Primary color (Dark Navy) used correctly
+[ ] Secondary color (Blue) used correctly
+[ ] Accent color (Teal) used correctly
+[ ] Text is readable on all backgrounds
+[ ] Gradient backgrounds display correctly
+
+Typography:
+[ ] Headings use Poppins font
+[ ] Body text uses Roboto font
+[ ] Font sizes are appropriate
+[ ] Line spacing is comfortable
+[ ] Text hierarchy is clear
+
+
+═══════════════════════════════════════════════════════════════════════
+⚡ PERFORMANCE TESTING
+═══════════════════════════════════════════════════════════════════════
+
+[ ] Homepage loads in under 2 seconds
+[ ] All pages load quickly
+[ ] Images load without delay
+[ ] No lag when clicking buttons
+[ ] Smooth scrolling works
+[ ] Animations are smooth
+[ ] No console errors (press F12 to check)
+[ ] No broken resources
+
+
+═══════════════════════════════════════════════════════════════════════
+🌐 BROWSER COMPATIBILITY TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Test in Multiple Browsers:
+[ ] Google Chrome - all features work
+[ ] Mozilla Firefox - all features work
+[ ] Microsoft Edge - all features work
+[ ] Safari (if available) - all features work
+[ ] Opera (if available) - all features work
+
+
+═══════════════════════════════════════════════════════════════════════
+♿ ACCESSIBILITY TESTING
+═══════════════════════════════════════════════════════════════════════
+
+[ ] All images have alt text
+[ ] Headings are in logical order (H1, H2, H3...)
+[ ] Links are descriptive
+[ ] Form labels are clear
+[ ] Color contrast is sufficient
+[ ] Can navigate with keyboard (Tab key)
+[ ] Focus indicators are visible
+
+
+═══════════════════════════════════════════════════════════════════════
+📊 CONTENT ACCURACY TESTING
+═══════════════════════════════════════════════════════════════════════
+
+Company Information:
+[ ] Company name: Seth & Greevs Pharmaceutical Private Limited
+[ ] Tagline: "Trusted Quality. Better Health. Every Day."
+[ ] Phone: +91 9492941100
+[ ] Email: seth&greevspharma@gmail.com
+[ ] Address: 4-193B, Kottalapalli Village, Vemulakota...
+
+Founder Information:
+[ ] Name: Venkata Reddy Yeruva
+[ ] Title: Founder & Managing Director
+
+Registration Details:
+[ ] CIN: U46497AP2025PTC123121
+[ ] Registration No: 123121
+[ ] Incorporation: 29 December 2025
+[ ] ROC: ROC Vijayawada
+[ ] Type: Private Limited Company
+[ ] Authorised Capital: ₹10,00,000
+[ ] Paid-up Capital: ₹1,00,000
+
+ISO Certification:
+[ ] Standard: ISO 9001:2015
+[ ] Certificate No: 0622Q479226
+[ ] Body: Toris Management Pvt. Ltd.
+[ ] Date: 22 June 2026
+[ ] Expiry: 21 June 2029
+
+Product Information:
+[ ] SETHPARA Tablets listed
+[ ] Composition: Aceclofenac and Paracetamol Tablets IP
+[ ] Other products show placeholder text
+
+
+═══════════════════════════════════════════════════════════════════════
+✅ FINAL CHECKS
+═══════════════════════════════════════════════════════════════════════
+
+[ ] All 5 pages load correctly
+[ ] All images display properly
+[ ] All links work (internal and external)
+[ ] Navigation works on all devices
+[ ] Forms validate correctly
+[ ] WhatsApp integration works
+[ ] No spelling errors found
+[ ] No broken functionality
+[ ] Website looks professional
+[ ] Ready to show to clients/customers
+
+
+═══════════════════════════════════════════════════════════════════════
+📝 NOTES & ISSUES FOUND
+═══════════════════════════════════════════════════════════════════════
+
+(Use this space to note any issues discovered during testing)
+
+Issue 1: _____________________________________________________________
+
+Solution: ____________________________________________________________
+
+
+Issue 2: _____________________________________________________________
+
+Solution: ____________________________________________________________
+
+
+Issue 3: _____________________________________________________________
+
+Solution: ____________________________________________________________
+
+
+═══════════════════════════════════════════════════════════════════════
+
+                           TESTING COMPLETE
+
+                   Website is ready for launch! ✓
+
+═══════════════════════════════════════════════════════════════════════
